@@ -3,7 +3,7 @@
 // 品牌图标对账 —— 连接器用的图标得跟 DOTV 的 logo 是同一份
 // =============================================================================
 // 连接器里的 icon.svg 是 DOTV logo 的一份拷贝（logo 本身是 `pnpm icons:brand`
-// 从 brand-icons.ts 生成的产物，见 packages/web/app/icon.svg）。
+// 从 brand-icons.ts 生成的产物，见 packages/main/app/icon.svg）。
 //
 // 两份东西各改各的，是这类「拷贝资产」最常见的腐烂方式：logo 换了，连接器的图标
 // 还停在旧版，公开仓上的商店卡片跟网站上的 logo 对不上，而且没人会发现。
@@ -24,7 +24,7 @@ const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const iconPath = join(repoRoot, "plugins/dotv-canvas/assets/icon.svg");
 
 /** 真源：do-tv 仓里由 `pnpm icons:brand` 生成的那份 logo。 */
-const sourcePath = resolve(repoRoot, "../web/app/icon.svg");
+const sourcePath = resolve(repoRoot, "../main/app/icon.svg");
 
 function main() {
   if (!existsSync(sourcePath)) {
@@ -44,7 +44,7 @@ function main() {
   }
   console.error(
     "[brand] 连接器的图标跟 DOTV logo 对不上 —— 换一下：\n" +
-      "  cp packages/web/app/icon.svg packages/connectors/plugins/dotv-canvas/assets/icon.svg",
+      "  cp packages/main/app/icon.svg packages/connectors/plugins/dotv-canvas/assets/icon.svg",
   );
   process.exitCode = 1;
 }

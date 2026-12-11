@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-10T09:23:09.844Z",
+  "generatedAt": "2026-12-11T23:35:45.654Z",
   "source": "packages/connectors",
-  "treeHash": "833c48c902eb4243f1afdf75a4fa9ffbc4e383b8290e1592f09f55a148d72c2e",
+  "treeHash": "a9a6b62e2a6042f65daa188679f52f3640ee792b84a431331722c38bccfbbfbb",
   "files": {
     ".agents/plugins/marketplace.json": "989edbb99b35c9d467b7d9a11f38a3760af9d17645414d3abf248c09d18f0075",
     ".claude-plugin/marketplace.json": "4a6bce51e6b303d1b433b6f692c8b830c7cb5cd6776cca677e7e756ee075e634",
@@ -31,7 +31,7 @@
     "plugins/dotv-canvas/commands/dotv-canvas.md": "2e86613c6f2bd4fde99d390f4a745ee6a64a632b36134642561f8ff53be7ece9",
     "plugins/dotv-canvas/skills/dotv-canvas/SKILL.md": "ebe940c970bc9f8313763a2b256e6e6343eb69674db5a9e99b444ef5957ca15c",
     "tooling/README.md": "18ff047d5604920e458524dd4685b61f35578fe31db60ab754977adc7d21d319",
-    "tooling/check-brand-icon.mjs": "6c4fa501a2ec23baab68154430b248aa5f9f18cd694076411efc31534518c7d1",
+    "tooling/check-brand-icon.mjs": "727c53fd2b9b4d8560faffd7fbc9a9b418b686fecf9952f49ba0e2081bbe02ea",
     "tooling/set-version.mjs": "b0a88a7fc1185dafb98b720d5e6de31447f82f0b3ca01042a37450348e4fe864",
     "tooling/sync.mjs": "10357ce7e0f5ca4aa3a704577dc279760881517a9e35eece3eeeb3863c6a99eb",
     "tooling/verify-marketplaces.mjs": "938cc85c26eb5aef3658528f5175e34f09bde31a3fa8c721094bada6ac5b7011",
